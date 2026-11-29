@@ -31,9 +31,9 @@ hymns:
           priority: required
     meditation:
       list:
-        - name: ""
+        - name: "The Hand of God Shall Hold You"
           book: G
-          priority: required
+          priority: flexible
     recessional:
       list:
         - name: "Sing Praise to God"
@@ -55,17 +55,18 @@ hymns:
           priority: required
     offertory:
       list:
-        - name: ""
+        - name: "Healing River of the Spirit"
           book: G
+          priority: required
     communion:
       list:
         - name: "We Are the Light of the World"
           book: G
     meditation:
       list:
-        - name: "Healing River of the Spirit"
+        - name: "The Hand of God Shall Hold You"
           book: G
-          priority: required
+          priority: flexible
     recessional:
       list:
         - name: "City of God"
@@ -89,19 +90,19 @@ hymns:
           priority: required
     communion:
       list:
-        - name: ""
-          book: G
-          priority: flexible
-    meditation:
-      list:
-        - name: ""
-          book: G
-          priority: flexible
-    recessional:
-      list:
-        - name: "Love Divine, All Loves Excelling"
+        - name: "Set Your Heart on the Higher Gifts"
           book: G
           priority: required
+    meditation:
+      list:
+        - name: "Not for Tongues of Heaven's Angels"
+          book: G
+          priority: required
+    recessional:
+      list:
+        - name: "You Are Called to Tell the Story"
+          book: G
+          priority: flexible
 """
 ```
 
