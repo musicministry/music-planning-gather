@@ -11,8 +11,8 @@ hymns:
   a:
     processional:
       list:
-        - name: "Sing a New Song"
-          book: BB
+        - name: "City of God"
+          book: G
           priority: required
     psalm:
       list:
@@ -21,32 +21,30 @@ hymns:
           priority: required
     offertory:
       list:
-        - name: "Lord, You Have Come to the Seashore"
-          book: BB
-          note: English; see note below
+        - name: "Lord, When You Came"
+          book: G
+          note: English
           priority: required
     communion:
       list:
-        - name: "I Know that My Redeemer Lives"
-          composer: Soper
-          book: BB
-          priority: required
+        - name: "Jesus, Hope of the World"
+          book: G
+          priority: flexible
     meditation:
       list:
-        - name: "The Lord Is My Light"
-          composer: Walker
-          book: BB
+        - name: "Two Fisherman"
+          book: G
           priority: required
     recessional:
       list:
-        - name: "City of God"
-          book: BB
+        - name: "You Walk along Our Shoreline"
+          book: G
           priority: required
   b:
     processional:
       list:
         - name: "Sing a New Song"
-          book: BB
+          book: G
           priority: required
     psalm:
       list:
@@ -56,57 +54,56 @@ hymns:
     offertory:
       list:
         - name: "The Summons"
-          book: BB
+          book: G
           priority: preferred
     communion:
       list:
-        - name: "Lord, You Have Come to the Seashore"
-          book: BB
-          note: English; see note below
-          priority: required
+        - name: "Jesus, Hope of the World"
+          book: G
+          priority: flexible
     meditation:
       list:
         - name: "Remember Your Love"
-          book: BB
+          book: G
           priority: required
     recessional:
       list:
-        - name: ""
-          book: BB
+        - name: "You Walk along Our Shoreline"
+          book: G
+          priority: required
   c:
     processional:
       list:
         - name: "Sing a New Song"
-          book: BB
+          book: G
           priority: required
     psalm:
       list:
         - name: "Your words, Lord, are Spirit and life."
           book: RA
-          priority: preferred
-        - name: "Your Words Are Spirit and Life"
-          composer: Farrell
-          book: BB
-          priority: optional
+          priority: required
     offertory:
       list:
         - name: "One Bread, One Body"
-          book: BB
+          book: G
           priority: required
     communion:
       list:
-        - name: "One Love Released"
-          book: BB
-          priority: required
+        - name: "Jesus, Hope of the World"
+          book: G
+          priority: flexible
     meditation:
       list:
         - name: "We Are Many Parts"
-          book: BB
-          priority: required
+          book: G
+          priority: preferred
+        - name: "Good News"
+          book: G
+          priority: optional
     recessional:
       list:
         - name: "Praise to You, O Christ, Our Savior"
-          book: BB
+          book: G
           priority: preferred
 """
 ```
