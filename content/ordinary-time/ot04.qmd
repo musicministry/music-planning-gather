@@ -12,7 +12,7 @@ hymns:
     processional:
       list:
         - name: "Gather Us In"
-          book: BB
+          book: G
           priority: required
     psalm:
       list:
@@ -21,29 +21,32 @@ hymns:
           priority: required
     offertory:
       list:
-        - name: "We Are the Light of the World"
-          book: BB
+        - name: "Seek Ye First"
+          book: G
           priority: required
     communion:
       list:
-        - name: "Seek Ye First"
-          book: BB
+        - name: "We Are the Light of the World"
+          book: G
           priority: required
     meditation:
       list:
-        - name: "Rejoice in the Promise of Jesus"
-          book: BB
+        - name: ""
+          book: G
           priority: required
     recessional:
       list:
-        - name: "Lead Me, Lord"
-          book: BB
-          priority: required
+        - name: "Sing Praise to God"
+          book: G
+          priority: optional
+        - name: "Called By Christ"
+          book: G
+          priority: optional
   b:
     processional:
       list:
-        - name: "Gather Your People"
-          book: BB
+        - name: "Gather Us In"
+          book: G
           priority: required
     psalm:
       list:
@@ -53,26 +56,26 @@ hymns:
     offertory:
       list:
         - name: ""
-          book: BB
+          book: G
     communion:
       list:
-        - name: ""
-          book: BB
+        - name: "We Are the Light of the World"
+          book: G
     meditation:
       list:
         - name: "Healing River of the Spirit"
-          book: BB
+          book: G
           priority: required
     recessional:
       list:
         - name: "City of God"
-          book: BB
+          book: G
           priority: preferred
   c:
     processional:
       list:
-        - name: "Gather the People"
-          book: BB
+        - name: "Gather Us In"
+          book: G
           priority: required
     psalm:
       list:
@@ -82,20 +85,22 @@ hymns:
     offertory:
       list:
         - name: "O God, You Search Me"
-          book: BB
+          book: G
           priority: required
     communion:
       list:
         - name: ""
-          book: BB
+          book: G
+          priority: flexible
     meditation:
       list:
         - name: ""
-          book: BB
+          book: G
+          priority: flexible
     recessional:
       list:
         - name: "Love Divine, All Loves Excelling"
-          book: BB
+          book: G
           priority: required
 """
 ```
