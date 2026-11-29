@@ -12,39 +12,6 @@ mass:
   a:
     kyrie:
       list:
-        - name: "Heritage Mass"
-          book: OCP
-          priority: required
-    gloria:
-      list:
-        - name: "Heritage Mass"
-          book: OCP
-          priority: required
-    holy-holy-holy:
-      list:
-        - name: "Heritage Mass"
-          book: OCP
-          priority: required
-    memorial-acclamation:
-      list:
-        - name: "Heritage Mass"
-          book: OCP
-          option: 'A ("*When we eat...*")'
-          year: "A"
-          priority: required
-    amen:
-      list:
-        - name: "Heritage Mass"
-          book: OCP
-          priority: required
-    lamb-of-god:
-      list:
-        - name: "Heritage Mass"
-          book: OCP
-          priority: required
-  b:
-    kyrie:
-      list:
         - name: "Chant Mode III"
           book: GIA
           priority: required
@@ -61,8 +28,8 @@ mass:
       list:
         - name: "A Community Mass"
           book: GIA
-          option: 'B ("*We proclaim...*")'
-          year: "B"
+          option: 'A ("*We proclaim...*")'
+          year: "A"
           priority: required
     amen:
       list:
@@ -72,40 +39,72 @@ mass:
     lamb-of-god:
       list:
         - name: "A Community Mass"
+          book: GIA
+          priority: required
+  b:
+    kyrie:
+      list:
+        - name: "Mass of Creation"
+          book: GIA
+          priority: required
+    gloria:
+      list:
+        - name: "Mass of Creation"
+          priority: required
+    holy-holy-holy:
+      list:
+        - name: "Mass of Creation"
+          book: GIA
+          priority: required
+    memorial-acclamation:
+      list:
+        - name: "Mass of Creation"
+          book: GIA
+          option: 'B ("*When we eat...*")'
+          year: "B"
+          priority: required
+    amen:
+      list:
+        - name: "Mass of Creation"
+          book: GIA
+          priority: required
+    lamb-of-god:
+      list:
+        - name: "Mass of Creation"
           book: GIA
           priority: required
   c:
     kyrie:
       list:
-        - name: "Mass of Christ the Savior"
-          book: OCP
+        - name: "Mass of Joy and Peace"
+          book: GIA
           priority: required
     gloria:
       list:
-        - name: "Mass of Christ the Savior"
-          book: OCP
+        - name: "Mass of Joy and Peace"
+          book: GIA
           priority: required
     holy-holy-holy:
       list:
-        - name: "Mass of Christ the Savior"
-          book: OCP
+        - name: "Mass of Joy and Peace"
+          book: GIA
           priority: required
     memorial-acclamation:
       list:
-        - name: "Mass of Christ the Savior"
-          book: OCP
+        - name: "Mass of Joy and Peace"
+          book: GIA
           option: 'C ("*Save us...*")'
           year: "C"
           priority: required
     amen:
       list:
-        - name: "Mass of Christ the Savior"
-          book: OCP
+        - name: "Mass of Joy and Peace"
+          book: GIA
           priority: required
     lamb-of-god:
       list:
-        - name: "Mass of Christ the Savior"
-          book: OCP
+        - name: "Mass of Joy and Peace"
+          book: GIA
           priority: required
 """
 ```
