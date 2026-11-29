@@ -11,9 +11,9 @@ hymns:
   a:
     processional:
       list:
-        - name: "All the Earth"
-          book: BB
-          priority: required
+        - name: "All the Ends of the Earth"
+          book: G
+          priority: flexible
     psalm:
       list:
         - name: "Here I am, Lord; I come to do your will."
@@ -21,7 +21,7 @@ hymns:
           priority: preferred
         - name: "Psalm 40: Here I Am"
           composer: Cooney
-          book: BB
+          book: G
           priority: optional
     offertory:
       list:
@@ -32,24 +32,24 @@ hymns:
       list:
         - name: "Behold the Lamb"
           composer: Willett
-          book: BB
+          book: G
           priority: required
     meditation:
       list:
         - name: "The Servant Song"
-          book: BB
+          book: G
           priority: preferred
     recessional:
       list:
-        - name: "Word of God, Come Down on Earth"
-          book: BB
-          priority: preferred
+        - name: "O Holy City, Seen of John"
+          book: G
+          priority: required
   b:
     processional:
       list:
-        - name: "All the Earth"
-          book: BB
-          priority: required
+        - name: "All the Ends of the Earth"
+          book: G
+          priority: flexible
     psalm:
       list:
         - name: "Here I am, Lord; I come to do your will."
@@ -57,37 +57,35 @@ hymns:
           priority: preferred
         - name: "Psalm 40: Here I Am"
           composer: Cooney
-          book: BB
+          book: G
           priority: optional
     offertory:
       list:
         - name: "Here I Am, Lord"
-          book: BB
+          book: G
           priority: required
     communion:
       list:
         - name: "Behold the Lamb"
           composer: Willett
-          book: BB
+          book: G
           priority: required
     meditation:
       list:
-        - name: "Servant Song"
-          book: BB
+        - name: "The Servant Song"
+          book: G
           priority: preferred
     recessional:
       list:
-        - name: ""
-          book: BB
+        - name: "Anthem"
+          book: G
+          priority: preferred
   c:
     processional:
       list:
-        - name: "All the Earth"
-          book: BB
-          priority: optional
         - name: "Come to the Feast"
-          book: BB
-          priority: optional
+          book: G
+          priority: preferred
     psalm:
       list:
         - name: "Proclaim his marvelous deeds to all the nations."
@@ -96,22 +94,24 @@ hymns:
     offertory:
       list:
         - name: "We Are Many Parts"
-          book: BB
+          book: G
           priority: required
     communion:
       list:
-        - name: "The Supper of the Lord"
-          book: BB
-          priority: required
+        - name: "One Bread, One Body"
+          book: G
+          priority: preferred
     meditation:
       list:
-        - name: "What Feast of Love"
-          book: BB
-          priority: required
+        - name: "May We Be One"
+          book: G
+          tune: "Communion Hymn"
+          priority: flexible
     recessional:
       list:
-        - name: ""
-          book: BB
+        - name: "All Hail the Power of Jesus' Name!"
+          book: G
+          priority: required
 """
 ```
 
